@@ -1,0 +1,16 @@
+@base = http://localhost:9099
+
+### health
+GET {{base}}/actuator/health/fileStorage
+
+### metric
+GET {{base}}/actuator/metric/http.server.request?status=404
+
+### logger
+GET {{base}}/actuator/loggers
+
+### info
+GET {{base}}/actuator/info
+
+### prometheus
+GET {{base}}/actuator/prometheus
