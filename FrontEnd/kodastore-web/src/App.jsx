@@ -205,7 +205,7 @@ function App() {
 
           <p>
             <label>
-              Stock
+              AvailableStock
               <input
                 type="number"
                 value={availableStock}
